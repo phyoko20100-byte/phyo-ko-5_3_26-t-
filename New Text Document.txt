@@ -1,0 +1,131 @@
+        <!-- categories section -->
+        <section id="categories">
+            <div class="categories_container">
+                <div class="categories_card">
+                    <div class="categories_image">
+                        <img src="Image/redmi_13_2.jpg" alt="Image" onclick="window.location.href='#'">
+                    
+                    </div>
+                    <p>Redmi_note_13_Pro</p>
+                    <p>5% discount</p>
+                </div>
+
+                <div class="categories_card">
+                    <div class="categories_image">
+                        <img src="Image/redmi_13_5.jpg" alt="Image" onclick="window.location.href='#'">
+                    
+                    </div>
+                    <p>Redmi_note_13_Pro</p>
+                    <p>5% discount</p>
+                </div>
+
+                <div class="categories_card">
+                    <div class="categories_image">
+                        <img src="Image/redmi_13_5.jpg" alt="Image" onclick="window.location.href='#'">
+                    
+                    </div>
+                    <p>Redmi_note_13_Pro</p>
+                    <p>5% discount</p>
+                </div>
+
+                <div class="categories_card">
+                    <div class="categories_image">
+                        <img src="Image/redmi_13_5.jpg" alt="Image" onclick="window.location.href='#'">
+                    
+                    </div>
+                    <p>Redmi_note_13_Pro</p>
+                    <p>5% discount</p>
+                </div>
+
+                <div class="categories_card">
+                    <div class="categories_image">
+                        <img src="Image/redmi_13_5.jpg" alt="Image" onclick="window.location.href='#'">
+                    
+                    </div>
+                    <p>Redmi_note_13_Pro</p>
+                    <p>5% discount</p>
+                </div>
+
+                <div class="categories_card">
+                    <div class="categories_image">
+                        <img src="Image/redmi_13_5.jpg" alt="Image" onclick="window.location.href='#'">
+                    
+                    </div>
+                    <p>Redmi_note_13_Pro</p>
+                    <p>5% discount</p>
+                </div>
+
+                <div class="categories_card">
+                    <div class="categories_image">
+                        <img src="Image/redmi_13_5.jpg" alt="Image" onclick="window.location.href='#'">
+                    
+                    </div>
+                    <p>Redmi_note_13_Pro</p>
+                    <p>5% discount</p>
+                </div>
+
+                <div class="categories_card">
+                    <div class="categories_image">
+                        <img src="Image/redmi_13_5.jpg" alt="Image" onclick="window.location.href='#'">
+                    
+                    </div>
+                    <p>Redmi_note_13_Pro</p>
+                    <p>5% discount</p>
+                </div>
+
+                <div class="categories_card">
+                    <div class="categories_image">
+                        <img src="Image/redmi_13_5.jpg" alt="Image" onclick="window.location.href='#'">
+                    
+                    </div>
+                    <p>Redmi_note_13_Pro</p>
+                    <p>5% discount</p>
+                </div>
+
+                <div class="categories_card">
+                    <div class="categories_image">
+                        <img src="Image/redmi_13_5.jpg" alt="Image" onclick="window.location.href='#'">
+                    
+                    </div>
+                    <p>Redmi_note_13_Pro</p>
+                    <p>5% discount</p>
+                </div>
+
+                <div class="categories_card">
+                    <div class="categories_image">
+                        <img src="Image/redmi_13_5.jpg" alt="Image" onclick="window.location.href='#'">
+                    
+                    </div>
+                    <p>Redmi_note_13_Pro</p>
+                    <p>5% discount</p>
+                </div>
+
+                <div class="categories_card">
+                    <div class="categories_image">
+                        <img src="Image/redmi_13_5.jpg" alt="Image" onclick="window.location.href='#'">
+                    
+                    </div>
+                    <p>Redmi_note_13_Pro</p>
+                    <p>5% discount</p>
+                </div>
+
+                <div class="categories_card">
+                    <div class="categories_image">
+                        <img src="Image/redmi_13_5.jpg" alt="Image" onclick="window.location.href='#'">
+                    
+                    </div>
+                    <p>Redmi_note_13_Pro</p>
+                    <p>5% discount</p>
+                </div>
+
+                <div class="categories_card">
+                    <div class="categories_image">
+                        <img src="Image/redmi_13_3.jpg" alt="Image" onclick="window.location.href='#'">
+                    
+                    </div>
+                    <p>Redmi_note_13_Pro</p>
+                    <p>5% discount</p>
+                </div>
+
+            </div>
+        </section>

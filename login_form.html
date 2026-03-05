@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redmi_note_13_Pro</title>
+    <link rel="icon" href="Image/icon.png" type="Image/png">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+</head>
+<body>
+    
+    
+    <main>
+        <!-- login section -->
+        <section id="login_c">
+            <div class="login_cl">
+                <div class="login_card">
+                    <h3>Login_Here</h3>
+                    <br>
+                    <i class="fa-solid fa-circle-user" onclick="window.location.href='login_form.html'"></i>
+                    <br>
+                    <br>
+
+                    <center>
+                        <div class="login_field">
+                            <form align="left">
+                                <label>Name</label>
+                                <div class="name">
+                                    <input type="text">
+                                </div>
+                                <label>Password</label>
+                                <div class="name">
+                                    <input type="password" required>
+                                </div><br>
+                                <center>
+                                    <div class="password">
+                                        <a href="#">Login</a>
+                                    </div>
+                                </center>
+                            </form>
+                        </div>
+                    </center>
+                </div>
+            </div>
+        </section>
+        <div class="text_container">
+            <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptates voluptatibus rerum asperiores modi dignissimos incidunt, ea deleniti dolores, sit, iusto sint non? Enim soluta illum non debitis nihil sapiente earum?</h3>
+        </div>
+        <br>
+
+        <!-- event section -->
+        <section id="event">
+            <div class="event_container">
+                <div class="event_image">
+                    <div data-aos="fade-down">
+                        <img src="Image/redmi_13_6.jpg" alt="Image" onclick="window.location.href='home.html'">
+                    </div>        
+                </div>
+            </div>
+        </section><br>
+        <!--Slider Section-->
+        <section id="slider">
+           <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide"><img src="Wraper/redmi_13_s_4.jpg" alt="Image" Onclick="window.location.href='home.html'"></div>
+                    <div class="swiper-slide"><img src="Wraper/redmi_13_s_5.jpg" alt="Image" onclick="window.location.href='home.html'"></div>
+                    <div class="swiper-slide"><img src="Wraper/redmi_13_s_6.jpg" alt="Image" onclick="window.location.href='home.html'"></div>
+                </div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-pagination"></div>
+            </div> 
+        </section>
+        <br>
+        <!-- event section -->
+        <section id="event">
+            <div class="event_container">
+                <div class="event_image">
+                    <div data-aos="fade-down">
+                        <img src="Wraper/redmi_13_s_11.jpg" alt="Image" onclick="window.location.href='home.html'">
+                    </div>        
+                </div>
+            </div>
+        </section>
+        <br>
+    </main>
+    <footer>
+        <!-- contact section -->
+        <section id="contact">
+            <div class="contact_container">
+                <ul>
+                    <img src="Image/@24.jpg" alt=" " onclick="window.location.href='login_form.html'">
+                    <p>Lorem ipsum dolor<br>
+                        sit amet consectetur<br>
+                        adipisicing elit.</p>
+                </ul>
+                <ul>
+                    <img src="Image/@25.jpg" alt=" " onclick="window.location.href='login_form.html'">
+                    <p>Lorem ipsum dolor<br>
+                        sit amet consectetur<br>
+                        adipisicing elit.</p>
+                </ul>
+                <ul>
+                    <img src="Image/@26.jpg" alt=" " onclick="window.location.href='login_form.html'">
+                    <p>Lorem ipsum dolor<br>
+                        sit amet consectetur<br>
+                        adipisicing elit.</p>
+                </ul>
+
+                <ul>
+                    <img src="Image/@27.jpg" alt=" " onclick="window.location.href='login_form.html'">
+                    <p>Lorem ipsum dolor<br>5
+                        sit amet consectetur<br>
+                        adipisicing elit.</p>
+                </ul>
+
+            </div>
+        </section>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+
+    <script>
+    		var swiper = new Swiper(".mySwiper", {
+        		
+				loop: true,
+        		speed: 1000,
+				autoplay:{
+            		delay:3000,
+            	},
+            	
+            	navigation:{
+            	    nextEl:".swiper-button-next",
+            	    prevEl:".swiper-button-prev",
+            	},
+            	pagination:{
+                	el:".swiper-pagination",
+                	clickable:true,
+            	},
+            effect:'cube' //'fade','cube','coverflow','flip',
+    		});
+	</script>
+</body>
+</html>

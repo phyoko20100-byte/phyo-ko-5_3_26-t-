@@ -1,0 +1,901 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+
+body{
+    position: relative;
+    background-color: midnightblue;
+}
+
+.nav_container a{
+    font-size: 40px;
+    text-decoration: none;
+    padding: 20px;
+    color: white;
+}
+
+.nav_bar li{
+    font-size: 20px;
+    list-style-type: none;
+    color: black;
+}
+
+
+.nav_link i{
+    size: 10px;
+}
+
+.nav{
+    width: 100%;
+    height: 120px;
+}
+
+.nav_container{
+    width: 100%;
+    height: 80px;
+    background: linear-gradient(325deg, red, blue);
+    display: flex;
+    align-items: center;
+    box-shadow: 5px 5px 10px black; 
+}
+
+.nav_container i{
+    font-size: 40px;
+    color: white;
+}
+
+.nav_bar{
+    padding: 20px 20px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 80px;
+}
+
+.nav_logo i{
+    font-size: 40px;
+    width: 80px;
+    border-radius: 50%;
+}
+
+#slider{
+    width: 100%;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+}
+
+.swiper {
+    width: 40%;
+    height: 90%;
+    
+}
+
+.swiper-slide {
+    text-align: center;
+    font-size: 18px;
+}
+
+.swiper-slide img {
+    width: 90%;
+    height: 100%;
+    object-fit: cover;
+    
+}
+
+#title{
+    width: 100%;
+    height: 600px;
+}
+
+.title_container{
+    width: 100%;
+    height: 580px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.title_c{
+    width: 90%;
+    height: 580px;
+    background: linear-gradient(30deg, blue, violet);
+    border-radius: 30px;
+    padding: 20px 20px;
+    box-shadow: 5px 5px 10px black;
+}
+
+.title_c p{
+    font-size: 40px;
+    color: white;
+}
+
+.title_layout{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 20px;
+}
+
+.title_style{
+    width: 40px;
+    height: 40px;
+    background: #000;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.title_style img{
+    width: 60%;
+    
+}
+
+.title_layout p{
+    font-size: 20px;
+
+}
+
+.product_grid{
+    width: 100%;
+    height: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.product_card{
+    width: 20%;
+    height: 85%;
+    background: #000;
+    border-radius: 20px;
+    padding: 10px 10px;
+    
+}
+
+.product_card iframe{
+    width: 100%;
+    border-radius: 20px;
+}
+
+#login{
+    text-align: center;
+}
+
+.login_container i{
+    color: white;
+    font-size: 150px;
+}
+
+h1{
+    text-align: center;
+    font-size: 60px;
+    color: white;
+}
+
+#button{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.button_container{
+    width: 350px;
+    height: 60px;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 30px;
+}
+
+.button_container i{
+    text-align: center;
+    font-size: 40px;
+    
+}
+
+.button_container a{
+     font-size: 35px;
+    color: navy;
+	text-decoration: none;
+}
+
+#categories{
+    width: 100%;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.categories_container{
+    width: 95%;
+    height: 550px;
+    background: linear-gradient(45deg, pink, darkblue);
+    border-radius: 50px;
+    box-shadow: 5px 5px 10px black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.categories_card {
+    width: 20%;
+    height: 330px;
+    background: linear-gradient(20deg, pink, yellow);
+    border-radius: 20px;
+    box-shadow: gray 1px 5px 10px;
+    padding: 15px;
+}
+
+
+.categories_image img{
+    width: 100%;
+    border-radius: 20px;
+    
+    
+}
+
+.categories_l {
+    color: navy;
+    width: 100%;
+    height: 55px;
+    background-color: white;
+    border-radius: 20px;
+    padding: 8px 0px;
+}
+
+.categories_container p{
+    font-size: 25px;
+    text-align: center;
+    
+}
+
+.box h2{
+    color: #000;
+    text-align: center;
+    
+}
+
+h2{
+    font-size: 50px;
+    padding: 0px 30px;
+    
+}
+
+#contact{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contact_container{
+    text-align: center;
+    width: 100%;
+    height: 180px;
+    background: linear-gradient(30deg, brown, darkblue);
+    box-shadow: 5px 5px 10px #000;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 50px 80px 20px 80px;
+}
+
+.contact_container p{
+    color: white;
+}
+
+.contact_container img{
+    width: 25%;
+    border-radius: 50%;
+}
+
+#service{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.service_container{
+    width: 85%;
+    height: 700px;
+    background: linear-gradient(20deg, blue, cyan, orange);
+    border-radius: 50px;
+    box-shadow: 5px 5px 10px #000;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 60px 0px 20px 100px;
+}
+
+.service_card{
+    width: 70%;
+    height: 300px;
+    background-color: white;
+    box-shadow: 5px 5px 10px #000;
+    border-radius: 20px;
+    font-size: 40px;
+    text-align: center;
+
+}
+
+.service_style{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 150px;
+    
+    padding: 20px 10px 20px 10px;
+}
+
+.service_style a{
+    text-decoration: none;
+    color: black;
+}
+
+.service_style li{
+    list-style-type: none;
+}
+
+.service_item i{
+    font-size: 80px;
+}
+
+.service_card p{
+
+    font-size: 25px;
+}
+
+.service_ci {
+    width: 55%;
+    height: 130px;
+    background-color: coral;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.service_card a{
+    text-decoration: none;
+    color: black;
+
+}
+
+.service_card p{
+    font-size: 18px;
+}
+
+.thank_container{
+    width: 100%;
+    height: 100px;
+    background: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 5px 5px 10px black;
+}
+.thank_style{
+    text-align: center;
+}
+
+.thank_style a{
+    text-decoration: none;
+    color: white;
+}
+
+.thank_style li{
+    font-size: 25px;
+    
+
+}
+
+.text_container{
+    width: 100%;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(225deg, blue, red);
+    box-shadow: 5px 5px 10px black;
+}
+
+h3{
+    color: white;
+    font-size: 40px;
+    text-align: center;
+}
+
+.event_image img{
+    width: 100%;
+    border-radius: 40px;
+}
+
+
+#nav_site{
+    width: 18%;
+    height: 100vh;
+}
+
+.nav_s {
+    width: 100%;
+    height: 100vh;
+    background-color: darkgrey;
+
+}
+
+.nav_container.active{
+    height: 120px;
+    gap: 100px;
+    
+}
+
+.nav_container.active span{
+    font-size: 30px;
+    opacity: 1;
+    transition: all 0.1s ease;
+}
+
+.nav_container.active span:hover{
+    letter-spacing: 5px;
+}
+
+.nav_container span{
+    opacity: 0;
+    transition: all 0.1s ease;
+}
+
+.nav_container.active .nav_logo i{
+    font-size: 80px;
+    width: 100px;
+    border-radius: 50%;
+}
+
+.nav_container.active .nav_bar{
+    gap: 100px;
+}
+
+#login_c{
+    width: 100%;
+    height: 70vh;
+
+}
+
+.login_cl{
+    width: 100%;
+    height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.login_card{
+    width: 25%;
+    height: 70vh;
+    background: linear-gradient(205deg, red, blue);
+    border-radius: 30px;
+    padding: 20px;
+    text-align: center;
+    
+}
+
+
+.login_field {
+    width: 100%;
+    height: 270px;
+    background-color: navy;
+    border-radius: 30px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.name input{
+    font-size: 20px;
+    width: 250px;
+    height: 40px;
+    border-radius: 15px;
+}
+
+.login_field label{
+    color: white;
+    font-size: 25px;
+}
+
+.login_card i{
+    color: white;
+    font-size: 120px;
+}
+
+.password{
+    width: 50%;
+    height: 60px;
+    border-radius: 30px;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.password a{
+    text-decoration: none;
+    font-size: 30px;
+    color: navy;
+}
+
+@media (max-width: 400px){
+    .nav{
+        width: 100%;
+        height: 50px;
+    }
+    
+    .nav_container{
+        width: 100%;
+        height: 35px;
+        box-shadow: 0px 0px 0px; 
+    }
+    .nav_bar{
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: end;
+        gap: 10px;
+    }
+    
+    .nav_logo i{
+        width: 0px;
+    }
+
+    .nav_container i {
+        font-size: 15px;
+    }    
+
+    .nav_container a{
+        font-size: 15px;
+        padding: 10px;
+    }
+    
+    .nav_container.active{
+        height: 50px;
+        gap: 15px;
+        
+    }
+ 
+    .nav_container.active span{
+        font-size: 9px;
+    }
+
+    .nav_container.active span:hover{
+        letter-spacing: 1px;
+    }
+
+    .nav_container.active .nav_logo i{
+        font-size: 35px;
+        width: 60px;
+    
+    }
+
+    .nav_container.active .nav_bar{
+        gap: 15px;
+    }
+
+        
+    #slider{
+        width: 100%;
+        height: 140px;
+        display: flex;
+        align-items: center;
+    }
+
+    .swiper {
+        width: 40%;
+        height: 90%;
+    }
+
+
+    .login_container i{
+        color: white;
+        font-size: 40px;
+    }
+
+    #button{
+        height: 50px;
+        display: flex;
+        align-items: center;
+    }
+
+    .button_container{
+        width: 150px;
+        height: 40px;
+        border-radius: 20px;
+    }
+
+    .button_container a{
+        font-size: 20px;
+        color: navy;
+        text-decoration: none;
+    }
+
+    #categories{
+        width: 100%;
+        height: 160px;
+    }
+    .categories_container{
+        width: 95%;
+        height: 160px;
+        border-radius: 15px;
+        box-shadow: 0px 0px 0px;
+        gap: 5px;
+    }
+
+    .categories_card {
+        width: 18%;
+        height: 80px;
+        border-radius: 10px;
+        box-shadow: gray 0.5px 2px 5px;
+        padding: 5px;
+    }
+
+
+    .categories_image img{
+        width: 100%;
+        border-radius: 10px;
+        
+        
+    }
+
+    .categories_l {
+        color: navy;
+        width: 100%;
+        height: 15px;
+        background-color: white;
+        border-radius: 6px;
+        text-align: center;
+        padding: 2px;
+        
+    }
+
+    .categories_container p{
+        font-size: 5px;
+        
+        
+    }
+
+    .event_image img{
+        border-radius: 15px;
+    }
+
+    .text_container{
+        font-size: 10px;
+        height: 50px;
+        box-shadow: 0px 0px 0px;
+    }
+    .text_container h3{
+        font-size: 10px;
+    }
+
+    .contact_container {
+        height: 50px;
+        gap: 20px;
+        padding: 15px;
+        box-shadow: 0px 0px 0px ;
+    }
+     
+    .contact_container img{
+        width: 25%;
+        border-radius: 50%;
+    }
+
+    .contact_container p{
+        font-size: 7px;
+    }
+
+    .thank_container {
+        height: 40px;
+        box-shadow: 0px 0px 0px;
+    }
+
+    .thank_style li{
+        font-size: 10px;
+    }
+    
+    h1{
+        font-size: 25px;
+    }
+
+    .service_container{
+        width: 85%;
+        height: 170px;
+        border-radius: 15px;
+        padding: 15px 0px 5px 35px;
+        box-shadow: 0px 0px 0px;
+    }
+
+    .service_card{
+        width: 60%;
+        height: 70px;
+        box-shadow: 2px 2px 6px #000;
+        border-radius: 12px;
+        font-size: 10px;
+    }
+
+    .service_style{
+        gap: 20px;
+        padding: 7px;
+    }
+
+    .service_style a{
+        text-decoration: none;
+        color: black;
+    }
+
+    .service_style li{
+        list-style-type: none;
+    }
+
+    .service_item i{
+        font-size: 18px;
+    }
+
+    .service_ci {
+        width: 70%;
+        height: 30px;
+        background-color: coral;
+    }
+
+
+    .service_card a{
+        text-decoration: none;
+        color: black;
+
+    }
+
+    .service_card p{
+        font-size: 4px;
+    }
+       
+    #login_c{
+        width: 100%;
+        height: 300px;
+        display: flex;
+        align-items: center;
+    }
+
+    .login_cl{
+        width: 100%;
+        height: 250px;
+    }
+
+    .login_card{
+        width: 45%;
+        height: 250px;
+        border-radius: 15px;
+        padding: 10px;
+        
+    }
+
+    .login_field {
+        width: 100%;
+        height: 140px;
+        background-color: navy;
+        border-radius: 15px;
+
+    }
+    .name input{
+        font-size: 20px;
+        width: 120px;
+        height: 16px;
+        border-radius: 15px;
+    }
+
+    .login_field label{
+        color: white;
+        font-size: 10px;
+    }
+
+    .login_card h3{
+        font-size: 20px;
+    }
+
+    .login_card i{
+        color: white;
+        font-size: 50px;
+    }
+
+    .password{
+        width: 50%;
+        height: 20px;
+        border-radius: 15px;
+    }
+
+    .password a{
+        text-decoration: none;
+        font-size: 10px;
+        color: navy;
+    }
+ 
+    #title{
+        width: 100%;
+        height: 180px;
+    }
+
+    .title_container{
+        width: 100%;
+        height: 230px;
+    }
+
+    .title_c{
+        width: 90%;
+        height: 150px;
+        border-radius: 15px;
+        padding: 10px 10px;
+        box-shadow: 0px 0px 0px;
+    }
+
+    .title_c p{
+        font-size: 12px;
+        color: white;
+    }
+
+    .title_layout{
+        gap: 10px;
+    }
+
+    .title_style{
+        width: 20px;
+        height: 20px;
+    }
+
+
+    .title_layout p{
+        font-size: 7px;
+
+    }
+
+    .product_grid{
+        width: 100%;
+        height: 80%;
+        gap: 7px;
+    }
+
+    .product_card{
+        width: 20%;
+        height: 85%;
+        background: #fff;
+        border-radius: 10px;
+        padding: 5px 5px;
+        
+    }
+
+    .product_card iframe{
+        width: 100%;
+        border-radius: 20px;
+    }
+
+    .title_style img{
+        width: 20%;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
